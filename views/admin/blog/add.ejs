@@ -1,0 +1,107 @@
+<%- include('../layout/head'); %>
+
+  <div id="wrapper">
+    <%- include('../layout/header'); %>
+      <%- include('../layout/sidebar'); %>
+
+        <div class="content-page">
+          <div class="content">
+            <div class="container-fluid">
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box">
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Admin</a></li>
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Blog</a></li>
+                        <li class="breadcrumb-item active">All Blogs</li>
+                      </ol>
+                    </div>
+                    <h4 class="page-title">Add Blogs: </h4>
+                  </div>
+                </div>
+              </div>
+              <!-- end page title -->
+
+              <div class="row">
+                <div class="col-12">
+                    <div class="card">
+
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <form action="/admin/blog/add" method="post" enctype="multipart/form-data">
+                                       
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <label for="simpleinput" class="form-label">Title<span
+                                                        class='text-danger'>*</span></label>
+                                                <input type="text" name="title" class="form-control"
+                                                    value="" placeholder="Please enter title">
+                                              
+                                                <span class="text-danger">
+                                                    <strong></strong>
+                                                </span>
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                              <label for="simpleinput" class="form-label">Upload Image<span
+                                                      class='text-danger'>*</span></label>
+                                              <input type="file" name="image_path" class="form-control"
+                                                  >
+                                            
+                                              <span class="text-danger">
+                                                  <strong></strong>
+                                              </span>
+                                            </div>
+                                           
+                                            <br/>
+                                            <!-- <div class="col-lg-6">
+                                              <label for="simpleinput" class="form-label">Description<span
+                                                      class='text-danger'>*</span></label>
+                                              <input type="text" name="description" class="form-control"
+                                                  value="">
+                                              <span class="text-danger">
+                                                  <strong></strong>
+                                              </span>
+                                            </div> -->
+
+                                            <p>&nbsp;&nbsp;</p>
+                                            <textarea name="description" id="my-expressjs-tinymce-app" placeholder="Please enter description" class="form-control">
+                                            </textarea>
+
+                                            <p>&nbsp;&nbsp;</p>
+                                            <div class="col-lg-6">
+                                                <label for="simpleinput" class="form-label">Status</label>
+                                                <select class="form-control" name="status">
+                                                    <option value="1">Active</option>
+                                                    <option value="0">Disable</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="col-lg-12">
+                                              <input type="submit" value="Save" class="btn btn-success waves-effect waves-light mt-3">
+                                                <!-- <button type="submit"
+                                                    class="btn btn-success waves-effect waves-light mt-3">Create
+                                                </button> -->
+                                            </div>
+
+                                        </div>
+                                    </form>
+                                </div> <!-- end col -->
+                            </div>
+                            <!-- end row-->
+
+                        </div> <!-- end card-body -->
+                    </div> <!-- end card -->
+                </div><!-- end col -->
+            </div>
+          
+
+            </div>
+
+          </div>
+
+          <%- include('../layout/footer'); %>
+        </div>
+  </div>

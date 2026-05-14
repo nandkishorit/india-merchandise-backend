@@ -1,0 +1,198 @@
+<%- include('../layout/header'); %>
+
+<div class="modal-body container">
+  <h1 class="heading" id="getQuote" data-name="Products" title="Products Get a Quote">Get a Quote<span class="m-dot">.</span></h1>
+  <p>Please make sure to complete all the information in the form provided below:</p>
+  <p class="mute-text">Note: All fields marked with (*) are necessary to successfully submit the form and receive appropriate assistance. Kindly fill them in for proper support.</p>
+  <!-- <form action="{{ action('MailController@sendMail') }}" method="POST" id="allproducts">  -->
+  <form  method="POST" id="allproducts">
+      @csrf
+      <div class="row">
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="salutation" title="Please choose a salutation between Mr. &amp; Mrs.">Salutation *</label>
+              <select class="field-control" id="salutation" name="salutation" required aria-required="true" placeholder="Choose salutation" tabindex="0">
+                  <option value="" selected>Choose salutation</option>
+                  <option value="Mr">Mr.</option>
+                  <option value="Mrs">Mrs.</option>
+              </select>
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="name" title="Please type your full name eg: Sophia Anderson">Name *</label>
+              <input type="text" id="name" name="name" class="field-control" placeholder="Type Name" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="email" title="Please type your full email id eg: sophiaanderson@gmail.com">Email *</label>
+              <input type="email" id="email" name="email" placeholder="Type email" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="phone" title="Please type your full mobile-no or phone-no eg: 9876543210">Phone or Mobile *</label>
+              <input type="text" id="phone" name="phone" placeholder="Type number" class="field-control" autocomplete="off" required aria-required="true" tabindex="0" maxlength="11" onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g,'')" >
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="alterphone" title="Please type your alternate mobile-no or phone-no eg: 9876543210">Alternate Phone or Mobile</label>
+              <input type="text" id="alterphone" name="alterphone" placeholder="Type alternate number" autocomplete="off" class="field-control" tabindex="0" maxlength="11" onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g,'')">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="company" title="Please type your full Company Name eg: ABC">Company *</label>
+              <input type="text" id="company" name="company" placeholder="Type company" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="role" title="Please type your role in the Company eg: Vice President">Role</label>
+              <input type="text" id="role" name="role" placeholder="Type role" class="field-control" autocomplete="off" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="industry" title="Please type your full Industry Name eg: ABC">Industry</label>
+              <input type="text" id="industry" name="industry" placeholder="Type industry" class="field-control" autocomplete="off" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="requesttype" title="Please choose a request type between Equipment Sale &amp; After Market Sale">Request Type</label>
+              <select class="field-control" id="requesttype" name="requesttype" placeholder="Choose request type" tabindex="0">
+                  <option value="" >Choose request type</option>
+                  <option value="Equipment Sale">Equipment Sale</option>
+                  <option value="After Market Sale">After Market Sale</option>
+              </select>
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="productcategory" title="Please choose between the Category of Product you want the quote">Product Category</label>
+              <select class="field-control" id="productcategory" name="productcategory" placeholder="Choose product category" tabindex="0">
+                  <option value="" disabled selected>Choose product category</option>
+                  <option value="Air Compressor and Vacuum Pump"><strong>Air Compressor and Vacuum Pump</strong></option>
+                  <option value="Lubricated Recip">Lubricated Recip</option>
+                  <option value="Oil Free Recip">Oil Free Recip</option>
+                  <option value="Recip Vacuum Pump">Recip Vacuum Pump</option>
+                  <option value="Lubricated Screw">Lubricated Screw</option>
+                  <option value="Oil Free Screw">Oil Free Screw</option>
+                  <option value="Oil Free Scroll">Oil Free Scroll</option>
+                  <option value="Oil Free Claw">Oil Free Claw</option>
+                  <option value="Lubricated Booster">Lubricated Booster</option>
+                  <option value="Oil Free Booster">Oil Free Booster</option>
+                  <option value="Dental">Dental</option>
+                  <option value="AIO Air">AIO Air</option>
+                  <option value="AIO Vacuum">AIO Vacuum</option>
+                  <option value="VP-VANE">VP-VANE</option>
+                  <option value="Dryer">Dryer</option>
+                  <option value="Tank">Tank</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Spares">Spares</option>
+                  <option value="Services">Services</option>
+                  <option value="Others">Others</option>
+                  <option value="Spray Guns"><strong>Spray Guns</strong></option>
+                  <option value="Manual Spray Gun">Manual Spray Guns</option>
+                  <option value="Automatic Spray Guns">Automatic Spray Guns</option>
+                  <option value="Electrostatic Spray Guns">Electrostatic Spray Guns</option>
+                  <option value="Airless Guns">Airless Guns</option>
+                  <option value="Air Assisted Airless Spray Guns">Air Assisted Airless Spray Guns</option>
+                  <option value="Air Brush">Air Brush</option>
+                  <option value="paint Feeding Pumps">Paint Feeding Pumps</option>
+                  <option value="Pressure Feed Tanks">Pressure Feed Tanks</option>
+                  <option value="Paint Equipment Accessories">Paint Equipment Accessories</option>
+                  <option value="Paint Circulation System">Paint Circulation System</option>
+                  <option value="Robotic Painting Solution">Robotic Painting Solution</option>
+                  <option value="Paint Booths">Paint Booths</option>
+              </select>
+          </div>
+          </div>
+          <div class="col-md-6 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="address" title="Please type your full address eg: 123 Main Street, Anytown, USA">Address</label>
+              <input type="text" id="address" name="address" placeholder="Type address" class="field-control" autocomplete="off" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="city" title="Please type your city eg: Austin, Texas">City *</label>
+              <input type="text" id="city" name="city" placeholder="Type city" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="state" title="Please type your state eg: Illinois">State *</label>
+              <input type="text" id="state" name="state" placeholder="Type state" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="country" title="Please type your country name eg: USA">Country *</label>
+              <input type="text" id="country" name="country" placeholder="Type country" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="form-group">
+              <label for="pincode" title="Please type your PIN/ZIP code eg: 201309">PIN/ZIP *</label>
+              <input type="tel" id="pincode" name="pincode" placeholder="Type Pin or Zip" class="field-control" autocomplete="off" required aria-required="true" tabindex="0">
+          </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+              <div class="form-group">
+                  <label for="GSTNumber" title="Please type your GST Number">GST Number</label>
+                  <input type="text" id="GSTNumber" name="GSTNumber" placeholder="Type GST Number" class="field-control" autocomplete="off" tabindex="0">
+              </div>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+              <div class="form-group">
+                  <label for="reference" title="Please type your reference">Reference <span class="mute-text">(optional)</span></label>
+                  <input type="text" id="reference" name="reference" placeholder="Type Reference" class="field-control" autocomplete="off" tabindex="0">
+              </div>
+          </div>
+          <div class="col-md-12 col-sm-12 col-xs-12">
+              <div class="form-group">
+                  <label for="requirementdetail" title="Please type your full requirement details">Requirement Detail *</label>
+                  <textarea class="field-control" id="requirementdetail" name="requirementdetail" placeholder="Type requirement detail" autocomplete="off" required aria-required="true" tabindex="0"></textarea>
+              </div>
+          </div>
+          <div class="col-md-4">
+          <div class="form-group{{ $errors->has('captcha') ? ' has-error' : '' }}">
+              <div class="captcha">
+                  <!-- <span>{!! captcha_img() !!}</span> -->
+                  <button type="button" class="btn btn-success btn-refresh"><i class="fa fa-refresh"></i></button>
+              </div>
+              <div id="errorsMessage" style="color:red;margin-top:10px";></div>
+              <input id="captcha" required type="text" class="form-control" placeholder="Enter Captcha" name="captcha">
+              <!-- @if (\Session::has('message'))
+                      <div class="alert alert-success">
+                      <ul>
+                      <li>{!! \Session::get('message') !!}</li>
+                      </ul>
+                      </div>
+              @endif -->
+              <!-- @if($errors->has('captcha'))
+              <span class="help-block">
+              </span>
+              @endif -->
+              </div>
+          </div>
+      </div>
+      
+      <div class="btn-group">
+          <button type="submit" name="send" class="cta prime-btn" id="submitbtn" role="button" title="Send Us" tabindex="0">Send Us</button>
+          <button type="reset" class="cta outline-btn" id="clearbtn" role="button" title="Clear Form" tabindex="0">Clear Form</button>
+      </div>
+  </form>
+</div>
+<div class="modal-body container">
+  <h1 class="heading" id="thankYouMsg" data-name="Thank you for" title="Thank you for Requesting a Quote">Requesting a Quote<span class="m-dot">.</span></h1>
+  <p>Our sales or support representatives will be in touch with you soon.</p>
+  <a href="{{ url('/products') }}" class="redirect-btn" role="button" data-dismiss="modal" target="_blank" title="Go to Product page to start over" tabindex="0">
+      Go to Product page <small>to start over</small>
+  </a>
+</div>
+<%- include('../layout/footer'); %>

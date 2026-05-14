@@ -1,0 +1,98 @@
+<%- include('../layout/head'); %>
+
+  <div id="wrapper">
+    <%- include('../layout/header'); %>
+      <%- include('../layout/sidebar'); %>
+
+        <div class="content-page">
+          <div class="content">
+            <div class="container-fluid">
+              <div class="row">
+                <div class="col-12">
+                  <div class="page-title-box">
+                    <div class="page-title-right">
+                      <ol class="breadcrumb m-0">
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Admin</a></li>
+                        <li class="breadcrumb-item"><a href="javascript: void(0);">Sub Category</a></li>
+                        <li class="breadcrumb-item active">All SubCategory</li>
+                      </ol>
+                    </div>
+                    <h4 class="page-title">Add SubCategory:</h4>
+                  </div>
+                </div>
+              </div>
+              <!-- end page title -->
+
+              <div class="row">
+                <div class="col-12">
+                    <div class="card">
+
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <form action="/admin/subcategory/add" method="post">
+                                       
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <label for="simpleinput" class="form-label">SubCategory Name <span
+                                                        class='text-danger'>*</span></label>
+                                                <input type="text" name="subcategory_name" class="form-control"
+                                                    value="" required>
+                                              
+                                                <span class="text-danger">
+                                                    <strong></strong>
+                                                </span>
+                                              
+                                            </div>
+                                           
+                                            <div class="col-lg-6">
+                                              <label for="simpleinput" class="form-label">Category<span
+                                                      class='text-danger'>*</span></label>
+                                                      <select name ="parent_category_id" class="form-control" required>
+                                                        <option value="">--Select Category--</option>
+                                                        <% for(var i=0; i < data.length; i++) { %>
+                                                          <option value='<%= data[i].id %>'><%= data[i].category_name %></option>
+                                                        <% } %>
+                                                        </select>
+                                            
+                                              <span class="text-danger">
+                                                  <strong></strong>
+                                              </span>
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <label for="simpleinput" class="form-label">Status</label>
+                                                <select class="form-control" name="status">
+                                                    <option value="1">Active</option>
+                                                    <option value="0">Disable</option>
+                                                </select>
+                                            </div>
+
+                                            
+
+                                            <div class="col-lg-12">
+                                              <input type="submit" value="Save" class="btn btn-success waves-effect waves-light mt-3">
+                                                <!-- <button type="submit"
+                                                    class="btn btn-success waves-effect waves-light mt-3">Create
+                                                </button> -->
+                                            </div>
+
+                                        </div>
+                                    </form>
+                                </div> <!-- end col -->
+                            </div>
+                            <!-- end row-->
+
+                        </div> <!-- end card-body -->
+                    </div> <!-- end card -->
+                </div><!-- end col -->
+            </div>
+          
+
+            </div>
+
+          </div>
+
+          <%- include('../layout/footer'); %>
+        </div>
+  </div>

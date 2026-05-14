@@ -1,0 +1,34 @@
+/*Fonts*/
+/*@font-face 
+{font-family: 'general_sansbold';src: url('../fonts/generalsans/generalsans-bold-webfont.eot');src: url('../fonts/generalsans/generalsans-bold-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-bold-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-bold-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'general_sansextralight';src: url('../fonts/generalsans/generalsans-extralight-webfont.eot');src: url('../fonts/generalsans/generalsans-extralight-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-extralight-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-extralight-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'general_sanslight';src: url('../fonts/generalsans/generalsans-light-webfont.eot');src: url('../fonts/generalsans/generalsans-light-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-light-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-light-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'general_sansmedium';src: url('../fonts/generalsans/generalsans-medium-webfont.eot');src: url('../fonts/generalsans/generalsans-medium-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-medium-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-medium-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'general_sansregular';src: url('../fonts/generalsans/generalsans-regular-webfont.eot');src: url('../fonts/generalsans/generalsans-regular-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-regular-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-regular-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'general_sanssemibold';src: url('../fonts/generalsans/generalsans-semibold-webfont.eot');src: url('../fonts/generalsans/generalsans-semibold-webfont.eot?#iefix') format('embedded-opentype'),url('../fonts/generalsans/generalsans-semibold-webfont.woff2') format('woff2'),url('../fonts/generalsans/generalsans-semibold-webfont.woff') format('woff');font-weight: normal;font-style: normal;}
+*/
+
+@font-face 
+{font-family: 'graphik_regular';src: url('../fonts/graphik/Graphik-Regular-Web.eot');src: url('../fonts/graphik/Graphik-Regular-Web.eot?#iefix') format('embedded-opentype'),url('../fonts/graphik/Graphik-Regular-Web.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'graphik_light';src: url('../fonts/graphik/Graphik-Light-Web.eot');src: url('../fonts/graphik/Graphik-Light-Web.eot?#iefix') format('embedded-opentype'),url('../fonts/graphik/Graphik-Light-Web.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'graphik_medium';src: url('../fonts/graphik/Graphik-Medium-Web.eot');src: url('../fonts/graphik/Graphik-Medium-Web.eot?#iefix') format('embedded-opentype'),url('../fonts/graphik/Graphik-Medium-Web.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'graphik_semibold';src: url('../fonts/graphik/Graphik-Semibold-Web.eot');src: url('../fonts/graphik/Graphik-Semibold-Web.eot?#iefix') format('embedded-opentype'),url('../fonts/graphik/Graphik-Semibold-Web.woff') format('woff');font-weight: normal;font-style: normal;}
+
+@font-face 
+{font-family: 'graphik_bold';src: url('../fonts/graphik/Graphik-Bold-Web.eot');src: url('../fonts/graphik/Graphik-Bold-Web.eot?#iefix') format('embedded-opentype'),url('../fonts/graphik/Graphik-Bold-Web.woff') format('woff');font-weight: normal;font-style: normal;}
